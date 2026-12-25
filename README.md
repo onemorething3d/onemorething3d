@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="One More Thing" width="100%" />
+  <img src="./assets/header.svg" alt="OneMoreThing" width="100%" />
 </p>
 
 <p align="center">
@@ -36,5 +36,5 @@
 </table>
 
 <p align="center">
-  <sub>One More Thing · Seoul, South Korea</sub>
+  <sub>OneMoreThing · Seoul, South Korea</sub>
 </p>
